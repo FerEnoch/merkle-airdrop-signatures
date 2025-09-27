@@ -1,66 +1,72 @@
-## Foundry
+# Merkle Airdrop with Signatures
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+A secure ERC20 token airdrop system using Merkle proofs and EIP-712 signatures, built with Foundry and compatible with zkSync.
 
-Foundry consists of:
+## Overview
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+This project implements a gas-efficient airdrop mechanism that combines:
+- **Merkle Tree Verification**: Ensures only eligible addresses can claim tokens
+- **EIP-712 Signatures**: Prevents unauthorized claims through cryptographic signatures
+- **zkSync Compatibility**: Deployable on zkSync Era for reduced costs
 
-## Documentation
+## Smart Contracts
 
-https://book.getfoundry.sh/
+- **`BagelToken.sol`**: ERC20 token with minting capabilities
+- **`MerkleAirdrop.sol`**: Core airdrop contract with signature verification
 
-## Usage
+## Features
 
-### Build
+✅ Merkle proof-based eligibility verification  
+✅ EIP-712 signature protection against unauthorized claims  
+✅ Gas-efficient batch claim prevention  
+✅ zkSync Era compatibility  
+✅ Comprehensive test coverage  
 
-```shell
-$ forge build
+## Quick Start
+
+### Prerequisites
+- [Foundry](https://book.getfoundry.sh/getting-started/installation)
+- Docker (for zkSync local node)
+- Node.js (for zkSync CLI)
+
+### Build & Test
+```bash
+forge build
+forge test
 ```
 
-### Test
+### Deploy on zkSync Local
+```bash
+# Make the script executable
+chmod +x interactZK.sh
 
-```shell
-$ forge test
+# Run the full deployment and interaction flow
+./interactZK.sh
 ```
 
-### Format
+This script will:
+1. Start a zkSync local node
+2. Deploy BagelToken and MerkleAirdrop contracts
+3. Generate and verify signatures
+4. Execute a complete airdrop claim
 
-```shell
-$ forge fmt
+## Project Structure
+
+```
+├── src/
+│   ├── BagelToken.sol         # ERC20 token contract
+│   └── MerkleAirdrop.sol      # Main airdrop contract
+├── script/
+│   ├── MakeMerkle.s.sol       # Merkle tree generation
+│   └── GenerateInput.s.sol    # Input data generation
+├── test/
+│   └── MerkleAirdrop.t.sol    # Comprehensive tests
+└── interactZK.sh              # zkSync deployment script
 ```
 
-### Gas Snapshots
+## Security Features
 
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+- **Merkle Proof Validation**: Prevents unauthorized address claims
+- **EIP-712 Signatures**: Cryptographic protection against replay attacks
+- **Single Claim Prevention**: Each address can only claim once
+- **OpenZeppelin Integration**: Battle-tested security primitives
