@@ -1,0 +1,50 @@
+[
+    {
+        "inputs": [
+            "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+            "25000000000000000000"
+        ],
+        "proof": [
+            "0x875631ab70d5c9a1430b5a44e60c2c218f68a62a01a73b2e49d03f130b04b5c9",
+            "0x0fb85f7b6df160de3a55fbbc3757e1166f70d574c0b5520e22040ad2b88d7a5d"
+        ],
+        "root": "0xd5f94f7a3eb4ff5d6a4bb748bd63c0103f80bf4f2a97d79a4f108d2daaa8b030",
+        "leaf": "0x0fd7c981d39bece61f7499702bf59b3114a90e66b51ba2c53abdf7b62986c00a"
+    },
+    {
+        "inputs": [
+            "0xAb5801a7D398351b8bE11C439e05C5B3259aeC9B",
+            "25000000000000000000"
+        ],
+        "proof": [
+            "0x0fd7c981d39bece61f7499702bf59b3114a90e66b51ba2c53abdf7b62986c00a",
+            "0x0fb85f7b6df160de3a55fbbc3757e1166f70d574c0b5520e22040ad2b88d7a5d"
+        ],
+        "root": "0xd5f94f7a3eb4ff5d6a4bb748bd63c0103f80bf4f2a97d79a4f108d2daaa8b030",
+        "leaf": "0x875631ab70d5c9a1430b5a44e60c2c218f68a62a01a73b2e49d03f130b04b5c9"
+    },
+    {
+        "inputs": [
+            "0x1Db3439a222C519ab44bb1144fC28167b4Fa6EE6",
+            "25000000000000000000"
+        ],
+        "proof": [
+            "0x91a59fba866ab3ad8b5f47873254651f8ffcecd734c6a55326001c81f2b97512",
+            "0xe25dfe0a96cfcdfa55f9758f30318d2bab8b536490bf0331e98e22cd82909877"
+        ],
+        "root": "0xd5f94f7a3eb4ff5d6a4bb748bd63c0103f80bf4f2a97d79a4f108d2daaa8b030",
+        "leaf": "0x2bc7bc0f0e2cc6b4f349fb598317c83fd701f46a2f104f6fdb44af1683572746"
+    },
+    {
+        "inputs": [
+            "0x0e466e7519A469f20168796a0807b758a2339791",
+            "25000000000000000000"
+        ],
+        "proof": [
+            "0x2bc7bc0f0e2cc6b4f349fb598317c83fd701f46a2f104f6fdb44af1683572746",
+            "0xe25dfe0a96cfcdfa55f9758f30318d2bab8b536490bf0331e98e22cd82909877"
+        ],
+        "root": "0xd5f94f7a3eb4ff5d6a4bb748bd63c0103f80bf4f2a97d79a4f108d2daaa8b030",
+        "leaf": "0x91a59fba866ab3ad8b5f47873254651f8ffcecd734c6a55326001c81f2b97512"
+    }
+]
